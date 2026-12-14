@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="D'Rabithah Parfume QA Automation Suite">
+    <test name="Authentication and Catalog Tests">
+        <classes>
+            <class name="tests.AuthTest"/>
+            <class name="tests.CatalogCartTest"/>
+        </classes>
+    </test>
+</suite>
